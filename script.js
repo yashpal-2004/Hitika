@@ -12,9 +12,9 @@ const birthdayConfig = {
     memories: ["center 52%", "center 5%", "center 20%"]
   },
   memories: [
-    { title: "THE BEGINNING", description: "Every beautiful story has a beginning. I’m glad ours does.", label: "CHAPTER 01 · THE START" },
-    { title: "THE LITTLE MOMENTS", description: "The random conversations, silly jokes, and moments I wish could last a little longer.", label: "CHAPTER 02 · THE IN-BETWEEN" },
-    { title: "MORE TO COME", description: "So many memories still waiting for us.", label: "CHAPTER 03 · TO BE CONTINUED" }
+    { title: "PHOOLON KE BEECH", description: "Yeh yellow outfit, haathon ki mehndi, aur tum—photo mein nazar sabse pehle tum par hi jaati hai.", label: "01 · YELLOW & FLOWERS" },
+    { title: "PINK WAALI PHOTO", description: "Pink suit mein tum, mehndi wale haath, aur yeh chhota sa candid moment. Bahut pyaari lag rahi hai.", label: "02 · PINK & MEHNDI" },
+    { title: "GOLDEN HOUR", description: "Sheeshe ke us paar shaam ki roshni, aur idhar meri favourite baby. Is photo ka rang hi alag hai.", label: "03 · OUT & ABOUT" }
   ],
   letter: `Happy Birthday, my love.\n\nI don't think words will ever be enough to explain how special you are to me. But today, I just want you to know that I'm grateful for you, for your smile, for your presence, and for all the little things that make you who you are.\n\nI hope this new year of your life brings you endless happiness, beautiful surprises, opportunities, and everything your heart wishes for.\n\nKeep smiling, keep being yourself, and never forget how special you are.\n\nYou deserve all the good things in this world.\n\nHappy Birthday, once again.`
 };
