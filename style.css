@@ -7,3 +7,7 @@
 .memories .eyebrow{color:#734333}
 .memories-head>p{color:#493331}
 .memory-caption{border-color:#351e1e35;color:#493331}
+.memory-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.memory-four{transform:rotate(1.5deg);margin-top:30px}
+@media(max-width:900px){.memory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.memory-grid{grid-template-columns:1fr}.memory-one,.memory-two,.memory-three,.memory-four{margin:0;transform:none}}
